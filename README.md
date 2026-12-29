@@ -22,3 +22,7 @@ Import the GitHub repository into Vercel. The included `vercel.json` runs `npm r
 - Connect an RSVP service and shared image storage before using this page to collect guest details or publish a shared gallery.
 
 Party date: Sunday, November 8, 2026, from 7:00 PM onwards, in Nashik. The host shares the exact address after RSVP.
+
+## Live Demo
+
+[Open the live application](https://houseparty-nine.vercel.app)
